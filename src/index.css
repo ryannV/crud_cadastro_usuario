@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  width: 100vw;
+  background-image: linear-gradient(to right top, #414448, #31373a, #232b2a, #181e1b, #0e1107);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  padding-top: 100px;
+  flex-direction: column;
+}
